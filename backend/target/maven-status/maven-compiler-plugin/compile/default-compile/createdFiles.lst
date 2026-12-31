@@ -1,0 +1,15 @@
+et\dubesure\dubebook\CustomerView.class
+et\dubesure\dubebook\ConfirmationStatus.class
+et\dubesure\dubebook\LedgerEntryRepository.class
+et\dubesure\dubebook\DemoData.class
+et\dubesure\dubebook\CreateCustomerRequest.class
+et\dubesure\dubebook\LedgerEntry.class
+et\dubesure\dubebook\CreateEntryRequest.class
+et\dubesure\dubebook\LedgerController.class
+et\dubesure\dubebook\ConfirmationRequest.class
+et\dubesure\dubebook\DashboardView.class
+et\dubesure\dubebook\DubeBookApplication.class
+et\dubesure\dubebook\Customer.class
+et\dubesure\dubebook\EntryType.class
+et\dubesure\dubebook\EntryView.class
+et\dubesure\dubebook\CustomerRepository.class
